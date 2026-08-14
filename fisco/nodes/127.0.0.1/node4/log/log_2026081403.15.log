@@ -1,0 +1,242 @@
+info|2026-08-14 03:15:47.835683|fisco-bcos-0x000000000305ef40|[INITIALIZER][initGlobalConfig],enableCompress=true,compatibilityVersion=2.11.0,versionNumber=34275328,enableStat=false,chainId=1,useSMCrypto=true,IgnoreObserverWriteRequest=false
+info|2026-08-14 03:15:47.836208|fisco-bcos-0x000000000305ef40|[INITIALIZER][SecureInitializerGM]get pub of node,nodeID=b37a3137ed9385844fb688a9e3ce51fe3075d44dbf3f1497b772dd290fc6c28d29b2add92e754834895419cb7ced1e747a2c7e1c663784a023ee819c530bf194
+info|2026-08-14 03:15:47.837456|fisco-bcos-0x000000000305ef40|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30300
+info|2026-08-14 03:15:47.837552|fisco-bcos-0x000000000305ef40|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30301
+info|2026-08-14 03:15:47.837608|fisco-bcos-0x000000000305ef40|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30302
+info|2026-08-14 03:15:47.837652|fisco-bcos-0x000000000305ef40|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30303
+info|2026-08-14 03:15:47.837714|fisco-bcos-0x000000000305ef40|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30304
+info|2026-08-14 03:15:47.837759|fisco-bcos-0x000000000305ef40|[P2P][Service] heartBeat,connected count=0
+info|2026-08-14 03:15:47.837780|fisco-bcos-0x000000000305ef40|[INITIALIZER][RPCInitializer],network_security.check_cert_issuer=true
+info|2026-08-14 03:15:47.839393|fisco-bcos-0x000000000305ef40|[CHANNEL][ChannelServer::run],threadPoolSize=8
+info|2026-08-14 03:15:47.839459|fisco-bcos-0x000000000305ef40|[CHANNEL]ChannelRPCServer started
+info|2026-08-14 03:15:47.839465|fisco-bcos-0x000000000305ef40|[INITIALIZER][RPCInitializer: ChannelRPCHttpServer started.],disableDynamicGroup=false,uncheckGroupMember=false,threadSize=8
+info|2026-08-14 03:15:47.839480|fisco-bcos-0x000000000305ef40|[INITIALIZER][LedgerInitializer]initConfig
+info|2026-08-14 03:15:47.839488|fisco-bcos-0x000000000305ef40|[LedgerInitializer],groupConfigPath=conf/
+info|2026-08-14 03:15:47.839588|fisco-bcos-0x000000000305ef40|[INITIALIZER][initSingleLedger] [GroupId], LedgerConstructor:  1,configFileName=conf/group.1.genesis,dataDir=data/
+info|2026-08-14 03:15:47.839634|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][parseGenesisConfig]initConsensusConfig/initStorageConfig/initTxConfig,configFile=conf/group.1.genesis
+info|2026-08-14 03:15:47.839644|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][initConsensusConfig],type=pbft,consensusTimeout=3,maxTxNum=1000,txGasLimit=300000000
+info|2026-08-14 03:15:47.839656|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][parsePublicKeyListOfSection],sectionName=consensus,it.first=0e88a234166f50a31c32bb4d36245da8452de3eb7b625ad32663bc5200f51732271085531cc5f6b85555c5502a17ed7808757453fe8283659382ea7db7b2f952
+info|2026-08-14 03:15:47.839666|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][parsePublicKeyListOfSection],sectionName=consensus,it.first=1d9e4ffb934c50f0eaaf2350666afead286c38984f32c4a7a54dd7defaf6dedb83818ba531d2e4b77b79fb4bc4a8c9b00d3a68b687f2afcc43656bdcf5f4e76e
+info|2026-08-14 03:15:47.839680|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][parsePublicKeyListOfSection],sectionName=consensus,it.first=d2be06b48d71670d60fc86817c9dc72de9482a43a67f45775ffe77ed7ce2cf519509dff24ea9c211f0fd2940d5a00b1c7534b8db93a6c1f9a95598f2d5bd86be
+info|2026-08-14 03:15:47.839689|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][parsePublicKeyListOfSection],sectionName=consensus,it.first=bc9e7d3bad7d11bf2c337a62c83e293720c28876216e16c81c8881258b73bf64c28c0299289a7dbb2bab47e5d4ac1f4a5a93cc293fbb52aa8db9659fb0905e83
+info|2026-08-14 03:15:47.839697|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][parsePublicKeyListOfSection],sectionName=consensus,it.first=b37a3137ed9385844fb688a9e3ce51fe3075d44dbf3f1497b772dd290fc6c28d29b2add92e754834895419cb7ced1e747a2c7e1c663784a023ee819c530bf194
+info|2026-08-14 03:15:47.839703|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][parsePublicKeyListOfSection],totalPubKeySize=5
+info|2026-08-14 03:15:47.839721|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][max_block_range],maxBlockRange=0,maxBlockPerProcess=3
+info|2026-08-14 03:15:47.839728|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][parseGenesisConfig],timestamp=1786648514000
+info|2026-08-14 03:15:47.839736|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam]setEVMFlags,enableFreeStorageVMSchedule=false,evmFlags=0
+info|2026-08-14 03:15:47.839746|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam]store evmFlag,evmFlag=0
+info|2026-08-14 03:15:47.839758|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam]store consensus time,consensusTimeout=3
+info|2026-08-14 03:15:47.839764|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][initMark],genesisMark=1-0e88a234166f50a31c32bb4d36245da8452de3eb7b625ad32663bc5200f51732271085531cc5f6b85555c5502a17ed7808757453fe8283659382ea7db7b2f952,1d9e4ffb934c50f0eaaf2350666afead286c38984f32c4a7a54dd7defaf6dedb83818ba531d2e4b77b79fb4bc4a8c9b00d3a68b687f2afcc43656bdcf5f4e76e,b37a3137ed9385844fb688a9e3ce51fe3075d44dbf3f1497b772dd290fc6c28d29b2add92e754834895419cb7ced1e747a2c7e1c663784a023ee819c530bf194,bc9e7d3bad7d11bf2c337a62c83e293720c28876216e16c81c8881258b73bf64c28c0299289a7dbb2bab47e5d4ac1f4a5a93cc293fbb52aa8db9659fb0905e83,d2be06b48d71670d60fc86817c9dc72de9482a43a67f45775ffe77ed7ce2cf519509dff24ea9c211f0fd2940d5a00b1c7534b8db93a6c1f9a95598f2d5bd86be,-pbft-storage-0-1000-300000000-3
+info|2026-08-14 03:15:47.839770|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][initIniConfig]initTxPoolConfig/initSyncConfig/initTxExecuteConfig,configFile=conf/group.1.ini
+info|2026-08-14 03:15:47.839847|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][initStorageConfig],stateType=storage,storageDB=rocksdb,storagePath=data//group1/block/RocksDB,baseDir=data//group1,dbtype=mysql,dbip=127.0.0.1,dbport=3306,dbcharset=utf8mb4,initconnections=15,maxconnections=50,scrollThreshold=2000,enableReconfirmCommittee=false
+info|2026-08-14 03:15:47.839859|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][initTxPoolConfig],txPoolLimit=150000,memorySizeLimit(MB)=512,notifyWorkerNum=2,txsExpirationTime(ms)=600000
+info|2026-08-14 03:15:47.839867|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][initSyncConfig],idleWaitMs=200
+info|2026-08-14 03:15:47.839874|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][initSyncConfig],enableSendTxsByTree=true,enableSendBlockStatusByTree=true
+info|2026-08-14 03:15:47.839881|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][initSyncConfig],gossipInterval=1000
+info|2026-08-14 03:15:47.839898|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][initSyncConfig],enableSendBlockStatusByTree=true,gossipInterval=1000,gossipPeers=3,syncTreeWidth=3,maxQueueSizeForBlockSync=536870912,txsStatusGossipMaxPeers=5,syncInfoPrintInterval=10,freeNodeRead=false
+info|2026-08-14 03:15:47.839905|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][InitTxExecuteConfig],enableParallel=true
+info|2026-08-14 03:15:47.839916|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][initConsensusIniConfig],maxTTL=2,minBlockGenerationTime=500,enablDynamicBlockSize=true,blockSizeIncreaseRatio=0.5,enableTTLOptimize=true,enablePrepareWithTxsHash=true
+info|2026-08-14 03:15:47.839932|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][initRPBFTConsensusIniConfig],broadcastPrepareByTree=true,prepareStatusBroadcastPercent=33,maxRequestMissedTxsWaitTime=100,maxRequestPrepareWaitTime=100
+info|2026-08-14 03:15:47.839939|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam][initFlowControlConfig],maxQPS=9223372036854775807,outGoingBandwidth(Bytes)=9223372036854775807
+info|2026-08-14 03:15:47.839945|fisco-bcos-0x000000000305ef40|[g:1][LedgerParam]parseSDKAllowList,sdkAllowList=[],enableSDKAllowListControl=false
+info|2026-08-14 03:15:47.839956|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initLedger][DBInitializer]
+info|2026-08-14 03:15:47.839962|fisco-bcos-0x000000000305ef40|[g:1][LEDGER]setSDKAllowList,groupId=1,sdkAllowListSize=0
+info|2026-08-14 03:15:47.839973|fisco-bcos-0x000000000305ef40|[g:1][CHANNEL]registerSDKAllowListByGroupId,groupId=1,size=0
+info|2026-08-14 03:15:47.839978|fisco-bcos-0x000000000305ef40|[g:1][CHANNEL]Disable group-level sdk permission control for sdk allowlist is empty
+info|2026-08-14 03:15:47.839984|fisco-bcos-0x000000000305ef40|[g:1][DBINITIALIZER] [initStorageDB]
+info|2026-08-14 03:15:47.839989|fisco-bcos-0x000000000305ef40|[g:1][DBINITIALIZER] [initRocksDBStorage]
+info|2026-08-14 03:15:47.840097|fisco-bcos-0x000000000305ef40|[g:1][ROCKSDB]open rocksDB handler,path=data//group1/block/RocksDB
+info|2026-08-14 03:15:47.842007|io_service-0x00007fe494bfa700|[NETWORK][Host]P2P StartAccept,Host=0.0.0.0:30304
+info|2026-08-14 03:15:47.843905|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30300
+info|2026-08-14 03:15:47.846046|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30301
+info|2026-08-14 03:15:47.857252|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30302
+info|2026-08-14 03:15:47.863483|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30303
+info|2026-08-14 03:15:47.865138|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30304
+info|2026-08-14 03:15:47.867491|fisco-bcos-0x000000000305ef40|[g:1][g:1][STORAGE][CachedStorage]Init flushStorage thread
+info|2026-08-14 03:15:47.867570|fisco-bcos-0x000000000305ef40|[g:1][DBINITIALIZER] [init CachedStorage],maxCapacity=32,maxForwardBlock=10
+info|2026-08-14 03:15:47.867580|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initLedger][initBlockChain]
+info|2026-08-14 03:15:47.867663|fisco-bcos-0x000000000305ef40|[g:1][LEDGER]set enableHexBlock to be false,version=34275328
+info|2026-08-14 03:15:47.867674|fisco-bcos-0x000000000305ef40|[g:1][BLOCKCHAIN][#checkAndBuildGenesisBlock],shouldBuild=true
+warning|2026-08-14 03:15:47.867706|fisco-bcos-0x000000000305ef40|[g:1][BLOCKCHAIN][getBlock]Can't find block,number=0
+info|2026-08-14 03:15:47.867767|fisco-bcos-0x000000000305ef40|[g:1][BLOCKCHAIN]init consensus timeout,consensus_timeout=3
+info|2026-08-14 03:15:47.868049|fisco-bcos-0x000000000305ef40|[g:1][g:1][STORAGE][CachedStorage]commit: 5 num: 0
+info|2026-08-14 03:15:47.868152|fisco-bcos-0x000000000305ef40|[g:1][g:1][STORAGE][CachedStorage]Submited block task: 0, current syncd block: 0
+info|2026-08-14 03:15:47.868168|fisco-bcos-0x000000000305ef40|[g:1][BLOCKCHAIN][#checkAndBuildGenesisBlock]Insert the 0th block
+info|2026-08-14 03:15:47.868310|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initLedger]initBlockChain SUCC
+info|2026-08-14 03:15:47.868400|fisco-bcos-0x000000000305ef40|[g:1][DBINITIALIZER] [createStateFactory],type=storage
+info|2026-08-14 03:15:47.868418|fisco-bcos-0x000000000305ef40|[g:1][DBINITIALIZER] createStorageState SUCC
+info|2026-08-14 03:15:47.868434|fisco-bcos-0x000000000305ef40|[g:1][DBINITIALIZER] [createStateFactory SUCC]
+info|2026-08-14 03:15:47.868450|fisco-bcos-0x000000000305ef40|[g:1][DBINITIALIZER] createExecutiveContext...
+info|2026-08-14 03:15:47.868474|fisco-bcos-0x000000000305ef40|[g:1][LEDGER]createGasMetric,vmFlagType=0
+info|2026-08-14 03:15:47.868490|fisco-bcos-0x000000000305ef40|[g:1][LEDGER]createGasMetric
+info|2026-08-14 03:15:47.868508|fisco-bcos-0x000000000305ef40|[g:1][DBINITIALIZER] create precompiledGasFactory and precompiledResultFactory
+info|2026-08-14 03:15:47.868524|fisco-bcos-0x000000000305ef40|[g:1][DBINITIALIZER] createExecutiveContext SUCC
+info|2026-08-14 03:15:47.868541|fisco-bcos-0x000000000305ef40|[g:1][DBINITIALIZER] [setSyncNumForCachedStorage],syncNum=0
+info|2026-08-14 03:15:47.868558|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initNetworkBandWidthLimiter: outGoingBandwidthLimit has been disabled],groupId=1
+info|2026-08-14 03:15:47.868575|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][QPSLimit has been disabled],groupId=1
+info|2026-08-14 03:15:47.868591|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initLedger][initBlockVerifier]
+info|2026-08-14 03:15:47.868608|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initLedger][initBlockVerifier SUCC],evmFlags=0
+info|2026-08-14 03:15:47.868625|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initLedger][initTxPool],txPoolLimit=150000
+info|2026-08-14 03:15:47.868782|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initLedger]initTxPool SUCC
+info|2026-08-14 03:15:47.868801|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initLedger][initSync],idleWaitMs=200,gossipInterval=1000,gossipPeers=3
+info|2026-08-14 03:15:47.868824|fisco-bcos-0x000000000305ef40|[g:1][LEDGER]Init sync master,enableSendBlockStatusByTree=true,enableSendTxsByTree=true
+info|2026-08-14 03:15:47.869111|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initLedger]initSync SUCC
+info|2026-08-14 03:15:47.869130|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initLedger][consensusInitFactory]
+info|2026-08-14 03:15:47.869147|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initLedger][createPBFTSealer]
+info|2026-08-14 03:15:47.869163|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initLedger][createPBFTSealer],baseDir=data//group1,Protocol=65544
+info|2026-08-14 03:15:47.869212|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initLedger]createPBFTSealer for PBFT or rPBFT,consensusType=pbft
+info|2026-08-14 03:15:47.869230|fisco-bcos-0x000000000305ef40|[g:1][LEDGER]createConsensusEngine: create PBFTEngine
+info|2026-08-14 03:15:47.869269|fisco-bcos-0x000000000305ef40|[g:1][CONSENSUS][PBFT]Register handler for PBFTEngine
+info|2026-08-14 03:15:47.869490|fisco-bcos-0x000000000305ef40|[g:1][CONSENSUS][PBFT]setMinBlockGenerationTime,minBlockGenerationTime=500,consensusTime=1000
+info|2026-08-14 03:15:47.869513|fisco-bcos-0x000000000305ef40|[g:1][LEDGER][initEventLogFilterManager]initEventLogFilterManager SUCC
+info|2026-08-14 03:15:47.869531|fisco-bcos-0x000000000305ef40|[LedgerInitializer init group succ],groupID=1
+info|2026-08-14 03:15:47.869671|fisco-bcos-0x000000000305ef40|[SafeHttpServer::StartListening]use default epoll
+info|2026-08-14 03:15:47.870409|fisco-bcos-0x000000000305ef40|[INITIALIZER][RPCInitializer JsonrpcHttpServer started],jsonrpc_IP=127.0.0.1,jsonrpc_listen_port=8549,jsonrpc_thread_count=8,ipv6=false,disableDynamicGroup=false,uncheckGroupMember=false
+info|2026-08-14 03:15:47.870449|fisco-bcos-0x000000000305ef40|[g:1][LEDGER]startAll...
+info|2026-08-14 03:15:47.874121|io_service-0x00007fe494bfa700|[NETWORK][Host]P2P Recv Connect, From=127.0.0.1:41184
+info|2026-08-14 03:15:47.875963|io_service-0x00007fe494bfa700|[NETWORK][Host]P2P StartAccept,Host=0.0.0.0:30304
+info|2026-08-14 03:15:47.877227|taskPool-1-0x00007fe483bd8700|[g:1][g:1][STORAGE][CachedStorage]Start commit block: 0 to backend storage
+info|2026-08-14 03:15:47.879788|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30300,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:15:47.879886|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30301,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:15:47.879924|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30302,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:15:47.879956|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30303,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:15:47.882228|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeServer succ,remote endpoint=127.0.0.1:41184
+info|2026-08-14 03:15:47.882302|io_service-0x00007fe494bfa700|[NETWORK][Host]startPeerSession, Remote=127.0.0.1:41184,local endpoint=127.0.0.1:30304,nodeID=b37a3137...
+info|2026-08-14 03:15:47.882390|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient succ,local endpoint=127.0.0.1:41184
+info|2026-08-14 03:15:47.882415|io_service-0x00007fe494bfa700|[NETWORK][Host]startPeerSession, Remote=127.0.0.1:30304,local endpoint=127.0.0.1:41184,nodeID=b37a3137...
+info|2026-08-14 03:15:47.885249|fisco-bcos-0x000000000305ef40|[g:1][GossipBlockStatus]start GossipBlockStatus succ
+info|2026-08-14 03:15:47.885276|fisco-bcos-0x000000000305ef40|[g:1][CONSENSUS][ConsensusEngine][Start ConsensusEngineBase]
+info|2026-08-14 03:15:47.885448|fisco-bcos-0x000000000305ef40|[g:1][CONSENSUS][PBFT]^^^^^^^^Report,num=0,sealerIdx=0,hash=85c7c00b...,next=1,tx=0,nodeIdx=2
+info|2026-08-14 03:15:47.885564|fisco-bcos-0x000000000305ef40|[g:1][ROCKSDB]open rocksDB handler,path=data//group1/pbftMsgBackup/RocksDB
+info|2026-08-14 03:15:47.885657|taskPool-1-0x00007fe483bd8700|[g:1][g:1][STORAGE][CachedStorage]
+---------------------------------------------------------------------
+Commit block: 0 to backend storage finished, current cached block: 0
+Flush elapsed time: 0.0084s
+---------------------------------------------------------------------
+info|2026-08-14 03:15:47.896681|fisco-bcos-0x000000000305ef40|[g:1][CONSENSUS][PBFT][PBFT init env successfully]
+info|2026-08-14 03:15:47.896702|fisco-bcos-0x000000000305ef40|[g:1][CONSENSUS][PBFT][Start PBFTEngine...]
+info|2026-08-14 03:15:47.896708|fisco-bcos-0x000000000305ef40|[g:1][CONSENSUS][SEALER][Start sealer module]
+info|2026-08-14 03:15:47.896817|fisco-bcos-0x000000000305ef40|[g:1][CONSENSUS][PBFT]^^^^^^^^Report,num=0,sealerIdx=0,hash=85c7c00b...,next=1,tx=0,nodeIdx=2
+info|2026-08-14 03:15:47.897046|fisco-bcos-0x000000000305ef40|[g:1][EVENT][EventLogFilterManager]start,m_maxBlockRange=0,m_maxBlockPerLoopFilter=3
+warning|2026-08-14 03:15:50.889399|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]ViewChangeWarning: not caused by omit empty block ,v=0,toV=1,curNum=0,hash=85c7c00b...,nodeIdx=2,myNode=b37a3137...
+warning|2026-08-14 03:15:50.889500|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]Find disconnectedNode,disconnectedNodeSize=4,sessionSize=0,minValidNodes=4,connectedNodeList=,disconnectedNode=0e88a234..., 1d9e4ffb..., bc9e7d3b..., d2be06b4..., ,idx=2
+info|2026-08-14 03:15:50.889581|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]checkTimeout Succ,view=0,toView=1,nodeIdx=2,changeCycle=1,myNode=b37a3137...,timecost=3
+warning|2026-08-14 03:15:55.387861|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]ViewChangeWarning: not caused by omit empty block ,v=0,toV=2,curNum=0,hash=85c7c00b...,nodeIdx=2,myNode=b37a3137...
+warning|2026-08-14 03:15:55.387985|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]Find disconnectedNode,disconnectedNodeSize=4,sessionSize=0,minValidNodes=4,connectedNodeList=,disconnectedNode=0e88a234..., 1d9e4ffb..., bc9e7d3b..., d2be06b4..., ,idx=2
+info|2026-08-14 03:15:55.388083|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]checkTimeout Succ,view=0,toView=2,nodeIdx=2,changeCycle=2,myNode=b37a3137...,timecost=2
+info|2026-08-14 03:15:57.838013|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30300
+info|2026-08-14 03:15:57.838189|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30301
+info|2026-08-14 03:15:57.838250|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30302
+info|2026-08-14 03:15:57.838329|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30303
+info|2026-08-14 03:15:57.838445|io_service-0x00007fe494bfa700|[P2P][Service] heartBeat,connected count=0
+info|2026-08-14 03:15:57.839908|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30300
+info|2026-08-14 03:15:57.840032|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30301
+info|2026-08-14 03:15:57.841273|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30302
+info|2026-08-14 03:15:57.841639|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30303
+info|2026-08-14 03:15:57.847931|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30300,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:15:57.848005|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30301,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:15:57.848041|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30302,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:15:57.850508|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30303,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+warning|2026-08-14 03:16:02.144321|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]ViewChangeWarning: not caused by omit empty block ,v=0,toV=3,curNum=0,hash=85c7c00b...,nodeIdx=2,myNode=b37a3137...
+warning|2026-08-14 03:16:02.144402|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]Find disconnectedNode,disconnectedNodeSize=4,sessionSize=0,minValidNodes=4,connectedNodeList=,disconnectedNode=0e88a234..., 1d9e4ffb..., bc9e7d3b..., d2be06b4..., ,idx=2
+info|2026-08-14 03:16:02.144479|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]checkTimeout Succ,view=0,toView=3,nodeIdx=2,changeCycle=3,myNode=b37a3137...,timecost=2
+info|2026-08-14 03:16:07.838654|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30300
+info|2026-08-14 03:16:07.838854|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30301
+info|2026-08-14 03:16:07.838957|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30302
+info|2026-08-14 03:16:07.839035|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30303
+info|2026-08-14 03:16:07.839111|io_service-0x00007fe494bfa700|[P2P][Service] heartBeat,connected count=0
+info|2026-08-14 03:16:07.839433|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30300
+info|2026-08-14 03:16:07.851283|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30301
+info|2026-08-14 03:16:07.851593|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30302
+info|2026-08-14 03:16:07.851712|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30303
+info|2026-08-14 03:16:07.856966|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30302,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:07.857081|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30301,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:07.857480|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30303,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:07.857562|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30300,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+warning|2026-08-14 03:16:12.274874|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]ViewChangeWarning: not caused by omit empty block ,v=0,toV=4,curNum=0,hash=85c7c00b...,nodeIdx=2,myNode=b37a3137...
+warning|2026-08-14 03:16:12.274976|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]Find disconnectedNode,disconnectedNodeSize=4,sessionSize=0,minValidNodes=4,connectedNodeList=,disconnectedNode=0e88a234..., 1d9e4ffb..., bc9e7d3b..., d2be06b4..., ,idx=2
+info|2026-08-14 03:16:12.275070|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]checkTimeout Succ,view=0,toView=4,nodeIdx=2,changeCycle=4,myNode=b37a3137...,timecost=3
+info|2026-08-14 03:16:17.839381|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30300
+info|2026-08-14 03:16:17.839557|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30301
+info|2026-08-14 03:16:17.839627|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30302
+info|2026-08-14 03:16:17.839724|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30303
+info|2026-08-14 03:16:17.839816|io_service-0x00007fe494bfa700|[P2P][Service] heartBeat,connected count=0
+info|2026-08-14 03:16:17.842117|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30300
+info|2026-08-14 03:16:17.842437|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30301
+info|2026-08-14 03:16:17.842579|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30302
+info|2026-08-14 03:16:17.842666|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30303
+info|2026-08-14 03:16:17.844635|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30301,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:17.845021|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30303,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:17.845719|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30300,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:17.849087|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30302,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+warning|2026-08-14 03:16:27.463540|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]ViewChangeWarning: not caused by omit empty block ,v=0,toV=5,curNum=0,hash=85c7c00b...,nodeIdx=2,myNode=b37a3137...
+warning|2026-08-14 03:16:27.463639|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]Find disconnectedNode,disconnectedNodeSize=4,sessionSize=0,minValidNodes=4,connectedNodeList=,disconnectedNode=0e88a234..., 1d9e4ffb..., bc9e7d3b..., d2be06b4..., ,idx=2
+info|2026-08-14 03:16:27.463728|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]checkTimeout Succ,view=0,toView=5,nodeIdx=2,changeCycle=5,myNode=b37a3137...,timecost=1
+info|2026-08-14 03:16:27.839978|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30300
+info|2026-08-14 03:16:27.840159|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30301
+info|2026-08-14 03:16:27.840205|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30302
+info|2026-08-14 03:16:27.840269|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30303
+info|2026-08-14 03:16:27.840343|io_service-0x00007fe494bfa700|[P2P][Service] heartBeat,connected count=0
+info|2026-08-14 03:16:27.840611|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30300
+info|2026-08-14 03:16:27.842499|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30301
+info|2026-08-14 03:16:27.843179|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30302
+info|2026-08-14 03:16:27.843833|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30303
+info|2026-08-14 03:16:27.845206|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30302,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:27.845745|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30300,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:27.845831|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30301,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:27.847373|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30303,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:37.840460|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30300
+info|2026-08-14 03:16:37.840615|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30301
+info|2026-08-14 03:16:37.840654|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30302
+info|2026-08-14 03:16:37.840723|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30303
+info|2026-08-14 03:16:37.840790|io_service-0x00007fe494bfa700|[P2P][Service] heartBeat,connected count=0
+info|2026-08-14 03:16:37.841034|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30300
+info|2026-08-14 03:16:37.841152|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30301
+info|2026-08-14 03:16:37.853884|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30302
+info|2026-08-14 03:16:37.855694|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30303
+info|2026-08-14 03:16:37.856573|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30300,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:37.856837|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30301,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:37.857060|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30302,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:37.857526|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30303,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:47.841134|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30300
+info|2026-08-14 03:16:47.841374|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30301
+info|2026-08-14 03:16:47.841447|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30302
+info|2026-08-14 03:16:47.841487|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30303
+info|2026-08-14 03:16:47.841528|io_service-0x00007fe494bfa700|[P2P][Service] heartBeat,connected count=0
+info|2026-08-14 03:16:47.853419|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30300
+info|2026-08-14 03:16:47.855200|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30301
+info|2026-08-14 03:16:47.855397|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30302
+info|2026-08-14 03:16:47.855467|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30303
+info|2026-08-14 03:16:47.856483|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30302,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:47.857530|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30300,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:47.858196|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30303,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:47.858522|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30301,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+warning|2026-08-14 03:16:50.248774|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]ViewChangeWarning: not caused by omit empty block ,v=0,toV=6,curNum=0,hash=85c7c00b...,nodeIdx=2,myNode=b37a3137...
+warning|2026-08-14 03:16:50.248848|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]Find disconnectedNode,disconnectedNodeSize=4,sessionSize=0,minValidNodes=4,connectedNodeList=,disconnectedNode=0e88a234..., 1d9e4ffb..., bc9e7d3b..., d2be06b4..., ,idx=2
+info|2026-08-14 03:16:50.248885|PBFT-1-0x00007fe479bc4700|[g:1][CONSENSUS][PBFT]checkTimeout Succ,view=0,toView=6,nodeIdx=2,changeCycle=6,myNode=b37a3137...,timecost=1
+info|2026-08-14 03:16:57.841868|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30300
+info|2026-08-14 03:16:57.841996|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30301
+info|2026-08-14 03:16:57.842016|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30302
+info|2026-08-14 03:16:57.842035|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30303
+info|2026-08-14 03:16:57.842077|io_service-0x00007fe494bfa700|[P2P][Service] heartBeat,connected count=0
+info|2026-08-14 03:16:57.842294|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30300
+info|2026-08-14 03:16:57.854157|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30301
+info|2026-08-14 03:16:57.854245|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30302
+info|2026-08-14 03:16:57.854300|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30303
+info|2026-08-14 03:16:57.855830|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30300,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:57.857124|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30301,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:57.857439|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30303,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:16:57.857916|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30302,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:17:07.842234|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30300
+info|2026-08-14 03:17:07.842377|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30301
+info|2026-08-14 03:17:07.842414|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30302
+info|2026-08-14 03:17:07.842441|io_service-0x00007fe494bfa700|[NETWORK][Host]Connecting to node,endpoint=127.0.0.1:30303
+info|2026-08-14 03:17:07.842468|io_service-0x00007fe494bfa700|[P2P][Service] heartBeat,connected count=0
+info|2026-08-14 03:17:07.853686|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30300
+info|2026-08-14 03:17:07.853835|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30301
+info|2026-08-14 03:17:07.853924|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30302
+info|2026-08-14 03:17:07.857796|io_service-0x00007fe494bfa700|[NETWORK][ASIO]asyncResolveConnect,endpoint=127.0.0.1:30303
+info|2026-08-14 03:17:07.858964|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30300,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:17:07.859040|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30301,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:17:07.859079|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30302,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)
+info|2026-08-14 03:17:07.859295|io_service-0x00007fe494bfa700|[NETWORK][Host]handshakeClient failed,endpoint=127.0.0.1:30303,code=336134278,message=certificate verify failed (SSL routines, ssl3_get_server_certificate)

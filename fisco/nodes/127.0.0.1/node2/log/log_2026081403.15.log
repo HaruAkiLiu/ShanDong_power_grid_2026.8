@@ -1,0 +1,2 @@
+info|2026-08-14 03:15:47.838185|fisco-bcos-0x0000000003d0ef40|[INITIALIZER][initGlobalConfig],enableCompress=true,compatibilityVersion=2.11.0,versionNumber=34275328,enableStat=false,chainId=1,useSMCrypto=true,IgnoreObserverWriteRequest=false
+info|2026-08-14 03:15:47.838653|fisco-bcos-0x0000000003d0ef40|[INITIALIZER][SecureInitializerGM]get pub of node,nodeID=d2be06b48d71670d60fc86817c9dc72de9482a43a67f45775ffe77ed7ce2cf519509dff24ea9c211f0fd2940d5a00b1c7534b8db93a6c1f9a95598f2d5bd86be

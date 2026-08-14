@@ -1,0 +1,30 @@
+[consensus]
+    ; consensus algorithm now support PBFT(consensus_type=pbft), Raft(consensus_type=raft)
+    ; rpbft(consensus_type=rpbft)
+    consensus_type=pbft
+    ; the max number of transactions of a block
+    max_trans_num=1000
+    ; in seconds, block consensus timeout, at least 3s
+    consensus_timeout=3
+    ; rpbft related configuration
+    ; the working sealers num of each consensus epoch
+    epoch_sealer_num=5
+    ; the number of generated blocks each epoch
+    epoch_block_num=1000
+    ; the node id of consensusers
+    node.0=0e88a234166f50a31c32bb4d36245da8452de3eb7b625ad32663bc5200f51732271085531cc5f6b85555c5502a17ed7808757453fe8283659382ea7db7b2f952
+    node.1=1d9e4ffb934c50f0eaaf2350666afead286c38984f32c4a7a54dd7defaf6dedb83818ba531d2e4b77b79fb4bc4a8c9b00d3a68b687f2afcc43656bdcf5f4e76e
+    node.2=d2be06b48d71670d60fc86817c9dc72de9482a43a67f45775ffe77ed7ce2cf519509dff24ea9c211f0fd2940d5a00b1c7534b8db93a6c1f9a95598f2d5bd86be
+    node.3=bc9e7d3bad7d11bf2c337a62c83e293720c28876216e16c81c8881258b73bf64c28c0299289a7dbb2bab47e5d4ac1f4a5a93cc293fbb52aa8db9659fb0905e83
+    node.4=b37a3137ed9385844fb688a9e3ce51fe3075d44dbf3f1497b772dd290fc6c28d29b2add92e754834895419cb7ced1e747a2c7e1c663784a023ee819c530bf194
+    
+[state]
+    type=storage
+[tx]
+    ; transaction gas limit
+    gas_limit=300000000
+[group]
+    id=1
+    timestamp=1786648514000
+[evm]
+    enable_free_storage=false

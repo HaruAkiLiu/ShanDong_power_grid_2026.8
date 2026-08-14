@@ -1,0 +1,18 @@
+config file path : config.ini
+[2026-08-14 03:15:47] Initializing...
+FISCO-BCOS Version : 2.11.0 gm
+Build Time         : 20240520 01:38:47
+Build Type         : Linux/g++/Release
+Git Branch         : HEAD
+Git Commit Hash    : bee4dda033297443f02774973445d954933db885
+Compile Options    : 
+[2026-08-14 03:15:47] The FISCO-BCOS is running...
+config file path : config.ini
+[2026-08-14 03:21:49] Initializing...
+FISCO-BCOS Version : 2.11.0 gm
+Build Time         : 20240520 01:38:47
+Build Type         : Linux/g++/Release
+Git Branch         : HEAD
+Git Commit Hash    : bee4dda033297443f02774973445d954933db885
+Compile Options    : 
+[2026-08-14 03:21:49] The FISCO-BCOS is running...

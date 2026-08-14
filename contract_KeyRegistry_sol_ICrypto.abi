@@ -1,0 +1,1 @@
+[{"inputs":[{"internalType":"bytes","name":"data","type":"bytes"}],"name":"sm3","outputs":[{"internalType":"bytes32","name":"","type":"bytes32"}],"stateMutability":"view","type":"function"}]

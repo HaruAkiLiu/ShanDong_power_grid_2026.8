@@ -1,0 +1,15 @@
+config file path : config.ini
+[2026-08-14 03:15:47] Initializing...
+[INITIALIZER][P2PInitializer]initConfig for P2PInitializer failed,check Port=30303,EINFO=/home/runner/work/FISCO-BCOS/FISCO-BCOS/deps/src/boost/boost/asio/basic_socket_acceptor.hpp(299): Throw in function basic_socket_acceptor<boost::asio::io_context>
+Dynamic exception type: boost::wrapexcept<boost::system::system_error>
+std::exception::what: bind: Address already in use [system:98 at /home/runner/work/FISCO-BCOS/FISCO-BCOS/deps/src/boost/boost/asio/detail/reactive_socket_service.hpp:161 in function 'bind']
+
+config file path : config.ini
+[2026-08-14 03:21:49] Initializing...
+FISCO-BCOS Version : 2.11.0 gm
+Build Time         : 20240520 01:38:47
+Build Type         : Linux/g++/Release
+Git Branch         : HEAD
+Git Commit Hash    : bee4dda033297443f02774973445d954933db885
+Compile Options    : 
+[2026-08-14 03:21:49] The FISCO-BCOS is running...

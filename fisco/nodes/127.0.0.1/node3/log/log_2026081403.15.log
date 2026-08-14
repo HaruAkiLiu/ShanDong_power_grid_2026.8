@@ -1,0 +1,5 @@
+info|2026-08-14 03:15:47.874300|fisco-bcos-0x0000000003360f40|[INITIALIZER][initGlobalConfig],enableCompress=true,compatibilityVersion=2.11.0,versionNumber=34275328,enableStat=false,chainId=1,useSMCrypto=true,IgnoreObserverWriteRequest=false
+info|2026-08-14 03:15:47.874833|fisco-bcos-0x0000000003360f40|[INITIALIZER][SecureInitializerGM]get pub of node,nodeID=bc9e7d3bad7d11bf2c337a62c83e293720c28876216e16c81c8881258b73bf64c28c0299289a7dbb2bab47e5d4ac1f4a5a93cc293fbb52aa8db9659fb0905e83
+error|2026-08-14 03:15:47.900162|fisco-bcos-0x0000000003360f40|[INITIALIZER][P2PInitializer]initConfig for P2PInitializer failed,check Port=30303,EINFO=/home/runner/work/FISCO-BCOS/FISCO-BCOS/deps/src/boost/boost/asio/basic_socket_acceptor.hpp(299): Throw in function basic_socket_acceptor<boost::asio::io_context>
+Dynamic exception type: boost::wrapexcept<boost::system::system_error>
+std::exception::what: bind: Address already in use [system:98 at /home/runner/work/FISCO-BCOS/FISCO-BCOS/deps/src/boost/boost/asio/detail/reactive_socket_service.hpp:161 in function 'bind']

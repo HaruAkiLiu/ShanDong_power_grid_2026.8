@@ -1,0 +1,6 @@
+# 国密密码学库（本项目用 python 3.11 或 3.14 均可）
+gmssl==3.2.2
+
+# FISCO Python SDK（3.x）需单独安装，从 GitHub 拉取：
+#   pip install https://github.com/FISCO-BCOS/python-sdk.git
+# 安装后还需按其 README 配置 client_config.py（账户、节点、证书路径）。
